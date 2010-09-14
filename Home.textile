@@ -12,3 +12,7 @@ You must put wkhtmltopdf-proxy script into your path (for example into /usr/loca
 bc. Unknown long argument --disable-smart-shrinking
 
 This can happen when You use wkhtmltopdf in oder version then You should (for example from Ubuntu repository), to fix this You must use version from http://code.google.com/p/wkhtmltopdf/downloads/list or this from PDFkit/bin
+
+h3. Use on Engine Yard AppCloud
+
+Be sure to identify Unix packages x11-libs/libXext and x11-libs/libXrender as dependencies of your application that uses PDFKit.
