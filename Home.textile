@@ -16,3 +16,17 @@ This can happen when You use wkhtmltopdf in oder version then You should (for ex
 h3. Use on Engine Yard AppCloud
 
 Be sure to identify Unix packages x11-libs/libXext and x11-libs/libXrender as dependencies of your application that uses PDFKit.
+
+h3. How to cache the PDF using Rails page caching and PDFKit
+
+# Disable the PDFKit middleware so that your controller handles the generation of the PDF.
+# Register PDF as a mime-type in environment.rb @Mime::Type.register "application/pdf", :pdf@
+# In your controller, cache pages just like normal with @caches_page :show@
+# create a format.pdf call in your respond_to block and init a new PDFKit object,  pass in the url to the current action and call to.pdf on it.
+
+bc. respond_to do |format|
+      format.html # show.html.erb
+      format.pdf { render :text => PDFKit.new( post_url(@post) ).to_pdf }
+end
+
+Now in your cache directory you'll create two cache files - one .html and one .pdf.
