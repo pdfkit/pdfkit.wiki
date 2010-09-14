@@ -15,8 +15,27 @@ This can happen when You use wkhtmltopdf in oder version then You should (for ex
 
 h3. Use on Engine Yard AppCloud
 
-Be sure to identify Unix packages x11-libs/libXext and x11-libs/libXrender as dependencies of your application that uses PDFKit.
+The Unix packages x11-libs/libXext and x11-libs/libXrender are dependencies needed to use PDFKit.
+Here are the instructions to get pdfkit up and running in the AppCloud.
 
+# On Engine Yard's AppCloud, they use gentoo.  Let's install the libs.  Type into your console:
+
+        sudo emerge libXext libXrender
+
+# After you install the Unix packages, complete the following
+
+    cd /usr/local/bin/
+
+If you have ran the pdfkit --install-wkthmlpdf already and it isn't working do: 
+
+    sudo rm wkhtmltopdf
+
+# Lastly type into console:
+
+    curl http://wkhtmltopdf.googlecode.com/files/wkhtmltopdf-0.10.0_beta5-static-i386.tar.lzma | lzcat - | tar xfv -
+    sudo mv wkhtmltopdf-i386 wkhtmltopdf
+
+A ticket has been filed regarding fixing the step within pdfkit to install wkhtmlpdf.  Until then, this will work.
 h3. How to cache the PDF using Rails page caching and PDFKit
 
 # Disable the PDFKit middleware so that your controller handles the generation of the PDF.
