@@ -9,7 +9,7 @@ Installing
 Install WKHTMLTOPDF
 ----------------------------------
 
-See https://github.com/jdpace/PDFKit/wiki/Installing-WKHTMLTOPDF
+See [[https://github.com/jdpace/PDFKit/wiki/Installing-WKHTMLTOPDF]]
 
 # Troubleshooting
 
