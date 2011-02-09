@@ -5,6 +5,12 @@ Mac
     mv wkhtmltopdf-0.9.9-OS-X.i368 /usr/local/bin/wkhtmltopdf
     chmod +x /usr/local/bin/wkhtmltopdf
 
+Mac with Homebrew
+------
+
+    # this can take awhile, around 90+ minutes
+    brew install WKHTMLTOPDF
+
 Linux (Ubuntu)
 ---------------------
 
