@@ -43,7 +43,7 @@ For 32-bit instance:
 
 For 64-bit instance:
 
-        curl http://wkhtmltopdf.googlecode.com/files/wkhtmltoimage-0.10.0_rc2-static-amd64.tar.bz2 | bunzip2 - | tar xvf -
+        curl http://wkhtmltopdf.googlecode.com/files/wkhtmltopdf-0.10.0_rc2-static-amd64.tar.bz2 | bunzip2 - | tar xvf -
         sudo mv wkhtmltopdf-amd64 wkhtmltopdf
 
 ### How to cache the PDF using Rails page caching and PDFKit
