@@ -36,8 +36,15 @@ If you have ran the pdfkit --install-wkthmlpdf already and it isn't working do:
 
 3. Lastly type into console:
 
+For 32-bit instance:
+
         curl http://wkhtmltopdf.googlecode.com/files/wkhtmltopdf-0.10.0_beta5-static-i386.tar.lzma | lzcat - | tar xfv -
         sudo mv wkhtmltopdf-i386 wkhtmltopdf
+
+For 64-bit instance:
+
+        curl http://wkhtmltopdf.googlecode.com/files/wkhtmltoimage-0.10.0_rc2-static-amd64.tar.bz2 | bunzip2 - | tar xvf -
+        sudo mv wkhtmltopdf-amd64 wkhtmltopdf
 
 ### How to cache the PDF using Rails page caching and PDFKit
 
