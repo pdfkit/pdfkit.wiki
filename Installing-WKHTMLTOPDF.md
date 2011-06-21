@@ -8,7 +8,7 @@ Mac
 Mac with Homebrew
 ------
 
-    # this can take awhile, around 90+ minutes
+    # this can take a while, around 90+ minutes
     brew install WKHTMLTOPDF
 
 Linux (Ubuntu)
