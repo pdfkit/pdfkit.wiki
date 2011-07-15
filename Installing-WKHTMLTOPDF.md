@@ -28,3 +28,17 @@ Linux (Ubuntu)
     tar xvjf wkhtmltopdf-0.9.9-static-i386.tar.bz2
     mv wkhtmltopdf-i386 /usr/local/bin/wkhtmltopdf
     chmod +x /usr/local/bin/wkhtmltopdf
+
+
+Linux (Gentoo on Rackspace Cloud)
+---------------------
+
+    # search for the following first using emerge --search <files here> I've just put the ones i needed.
+    # Note that we may find an easier way later, but wkhtmltopdf responded each time needing these pkgs.
+    sudo emerge libXext app-admin/eselect-fontconfig x11-libs/libXrender
+
+    # for 64bits OS
+    wget http://wkhtmltopdf.googlecode.com/files/wkhtmltopdf-0.9.9-static-amd64.tar.bz2 
+    tar xvjf wkhtmltopdf-0.9.9-static-amd64.tar.bz2
+    mv wkhtmltopdf-amd64 /usr/local/bin/wkhtmltopdf
+    chmod +x /usr/local/bin/wkhtmltopdf
