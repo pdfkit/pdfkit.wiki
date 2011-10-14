@@ -14,6 +14,11 @@ Mac with Homebrew
 Linux (Ubuntu)
 ---------------------
 
+    # Install the wkhtmltopdf package
+    sudo aptitude install wkhtmltopdf
+
+or...
+
     # first, installing dependencies
     sudo aptitude install openssl build-essential xorg libssl-dev
 
