@@ -59,3 +59,8 @@ For 64-bit instance:
         end
 
 Now in your cache directory you'll create two cache files - one `.html` and one `.pdf`.
+
+### Optimizations
+
+PDFKit does some rather expensive operations to keep the API simple, like parsing your html to extract stylesheets.  
+If you need to speed it up see this gist https://gist.github.com/1330326  
