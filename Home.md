@@ -38,7 +38,7 @@ If you have ran the pdfkit --install-wkthmlpdf already and it isn't working do:
 
 For 32-bit instance:
 
-        curl http://wkhtmltopdf.googlecode.com/files/wkhtmltopdf-0.10.0_beta5-static-i386.tar.lzma | lzcat - | tar xfv -
+        curl http://wkhtmltopdf.googlecode.com/files/wkhtmltopdf-0.10.0_beta5-static-i386.tar.lzma | lzcat - | sudo tar xfv -
         sudo mv wkhtmltopdf-i386 wkhtmltopdf
 
 For 64-bit instance:
