@@ -11,6 +11,12 @@ Mac with Homebrew
     # this can take a while, around 90+ minutes
     brew install WKHTMLTOPDF
 
+Linux (ArchLinux)
+---------------------
+
+    # Install the wkhtmltopdf package from community
+    sudo pacman -Sy wkhtmltopdf
+
 Linux (Ubuntu)
 ---------------------
 
