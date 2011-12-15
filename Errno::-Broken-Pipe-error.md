@@ -1,6 +1,6 @@
 you will probably experience an "Errno::EPIPE (Broken pipe)" error in your rails logs.
 
-What to do : login as root or with "# su -"
+What to do : login as root or with  `su -`
 
 From your root directory: 
 1. Disable SELinux by: 
