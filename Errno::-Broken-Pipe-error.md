@@ -1,4 +1,3 @@
-WKHTMLTOPDF and SELinux (Broken Pipe Error) (Preview)
 you will probably experience an "Errno::EPIPE (Broken pipe)" error in your rails logs.
 
 What to do : login as root or with "# su -"
