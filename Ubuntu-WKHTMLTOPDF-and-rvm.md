@@ -25,5 +25,5 @@ I then restarted my app for good measure.
 
 Lastly, make sure you change your production.rb environment file (2.3.5 here, the good rails version :-) to something like:
 ```ruby
-config.middleware.use PDFKit::Middleware, :print_media_type => true, :wkhtmltopdf = '/home/pjammer/.rvm/gems/ruby-1.8.7-p249/bin/wkhtmltopdf'
+config.middleware.use PDFKit::Middleware, :print_media_type => true, :wkhtmltopdf => '/home/pjammer/.rvm/gems/ruby-1.8.7-p249/bin/wkhtmltopdf'
 ```
