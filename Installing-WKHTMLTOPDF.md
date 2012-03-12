@@ -53,3 +53,12 @@ Linux (Gentoo on Rackspace Cloud)
     tar xvjf wkhtmltopdf-0.9.9-static-amd64.tar.bz2
     mv wkhtmltopdf-amd64 /usr/local/bin/wkhtmltopdf
     chmod +x /usr/local/bin/wkhtmltopdf
+
+Linux (OpenSUSE)
+---------------------
+
+    # For 32bits
+    zypper in http://download.opensuse.org/repositories/home:/prusnak/openSUSE_12.1/i586/wkhtmltopdf-0.9.9-2.2.i586.rpm
+
+    # For 64bits
+    zypper in http://download.opensuse.org/repositories/home:/prusnak/openSUSE_12.1/x86_64/wkhtmltopdf-0.9.9-2.2.x86_64.rpm
