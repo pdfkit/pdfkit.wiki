@@ -21,7 +21,7 @@ Linux (Ubuntu)
 ---------------------
 
     # Install the wkhtmltopdf package
-    sudo aptitude install wkhtmltopdf
+    sudo apt-get install wkhtmltopdf
 
 or...
 
