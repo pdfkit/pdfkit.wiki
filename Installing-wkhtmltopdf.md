@@ -4,6 +4,10 @@ Visit the [wkhtmltopdf home page](http://code.google.com/p/wkhtmltopdf/).
 
 Download the static binary for your architecture at the [wkhtmltopdf downloads list](http://code.google.com/p/wkhtmltopdf/downloads/list), extract the file to a directory that is in your PATH, such as /opt or /usr/local/bin and run from there.
 
+### Debian / Ubuntu
+
+`apt-get install wkhtmltopdf`
+
 ## Windows
 
 Download the installer from the [wkhtmltopdf downloads list](http://code.google.com/p/wkhtmltopdf/) and [tell PDFKit where it is](https://github.com/pdfkit/pdfkit#configuration).
