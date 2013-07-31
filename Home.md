@@ -1,4 +1,4 @@
-Welcome to the PDFKit wiki!!!
+Welcome to the PDFKit wiki!
 ======================
 
 Installing
