@@ -13,7 +13,7 @@ Installing the gem
 Install WKHTMLTOPDF
 ----------------------------------
 
-See (Installing WKHTMLTOPDF)[https://github.com/pdfkit/pdfkit/wiki/Installing-WKHTMLTOPDF]
+See [Installing WKHTMLTOPDF](https://github.com/pdfkit/pdfkit/wiki/Installing-WKHTMLTOPDF)
 
 Getting Started
 ----------------
