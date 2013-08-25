@@ -37,6 +37,13 @@ Getting Started
     # Add any kind of option through meta tags
     PDFKit.new('<html><head><meta name="pdfkit-page_size" content="Letter"')
 
+## Using cookies in scraping
+If you want to pass a cookie to cookie to pdfkit to scrape a website, you can 
+pass it in a hash:
+```ruby
+kit = PDFKit.new(url, cookie: {cookie_name, cookie_value})
+```
+
 Continue setting up:
 --------------------
 - Configuration options
