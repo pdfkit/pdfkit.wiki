@@ -1,5 +1,11 @@
 # Troubleshooting
 
+### Errno:: Broken Pipe error
+[See this wiki page](https://github.com/pdfkit/pdfkit/wiki/Errno::-Broken-Pipe-error)
+
+### Ubuntu WKHTMLTOPDF and rvm
+[See this wiki page](https://github.com/pdfkit/pdfkit/wiki/Ubuntu-WKHTMLTOPDF-and-rvm)
+
 ### Unknown long argument --disable-smart-shrinking
 
 This can happen when You use wkhtmltopdf in oder version then You should (for example from Ubuntu repository), to fix this You must use version from http://code.google.com/p/wkhtmltopdf/downloads/list or this from PDFkit/bin
