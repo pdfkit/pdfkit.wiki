@@ -1,4 +1,4 @@
-Welcome to the PDFKit wiki!
+Welcome to PDFKit!
 ======================
 
 PDFKit is a ruby gem that allows you to generate PDFs using only HTML/CSS. It requires wkhtmltopdf. 
