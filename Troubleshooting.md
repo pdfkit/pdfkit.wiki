@@ -6,6 +6,9 @@
 ### Ubuntu WKHTMLTOPDF and rvm
 [See this wiki page](https://github.com/pdfkit/pdfkit/wiki/Ubuntu-WKHTMLTOPDF-and-rvm)
 
+### 'page-break-inside: avoid' on tr elements not respected
+[See this wiki page](https://github.com/pdfkit/pdfkit/wiki/table-page-breaks)
+
 ### Unknown long argument --disable-smart-shrinking
 
 This can happen when You use wkhtmltopdf in oder version then You should (for example from Ubuntu repository), to fix this You must use version from http://code.google.com/p/wkhtmltopdf/downloads/list or this from PDFkit/bin
