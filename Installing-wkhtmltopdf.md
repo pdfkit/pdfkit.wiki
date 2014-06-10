@@ -14,7 +14,7 @@ Download the installer from the [wkhtmltopdf downloads list](http://code.google.
 
 ## Mac
 
-Download the disk image from [wkhtmltopdf downloads list](http://code.google.com/p/wkhtmltopdf/) and copy the file to a directory where PDFKit can find it. Homebrew is also available, run `brew install wkhtmltopdf`.
+Download the disk image from [wkhtmltopdf downloads list](http://code.google.com/p/wkhtmltopdf/) and copy the file to a directory where PDFKit can find it.
 
 ## Compilation
 
