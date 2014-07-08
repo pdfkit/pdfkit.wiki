@@ -1,21 +1,17 @@
-Visit the [wkhtmltopdf home page](http://wkhtmltopdf.org/).
+Visit the [wkhtmltopdf home page](http://wkhtmltopdf.org/) and download the binary from the [downloads page](http://wkhtmltopdf.org/downloads.html#stable).
 
 ## Linux
 
-Download the static binary for your architecture at the [wkhtmltopdf downloads list](http://wkhtmltopdf.org/downloads.html), extract the file to a directory that is in your PATH, such as /opt or /usr/local/bin and run from there.
-
-### Debian / Ubuntu
-
-`apt-get install wkhtmltopdf`
+Install the package using your distribution's package manager. In case your distribution is not listed there, please compile the source code. It is not recommended to install the binary compiled for another distribution/version, as it may have been compiled with different settings/libraries.
 
 ## Windows
 
-Download the installer from the [wkhtmltopdf downloads list](http://code.google.com/p/wkhtmltopdf/) and [tell PDFKit where it is](https://github.com/pdfkit/pdfkit#configuration).
+Run the installer and [tell PDFKit where it is](https://github.com/pdfkit/pdfkit#configuration).
 
 ## Mac
 
-Download the disk image from [wkhtmltopdf downloads list](http://code.google.com/p/wkhtmltopdf/) and copy the file to a directory where PDFKit can find it.
+Run the package.
 
 ## Compilation
 
-You can also [compile from source](http://code.google.com/p/wkhtmltopdf/wiki/compilation).
+You can also [compile from source](https://github.com/wkhtmltopdf/wkhtmltopdf/blob/master/INSTALL.md#others).
