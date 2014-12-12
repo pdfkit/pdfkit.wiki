@@ -48,7 +48,7 @@ Continue setting up:
 --------------------
 - [Configuration options](https://github.com/pdfkit/pdfkit/wiki/Configuration)
 - [Use with Rails](https://github.com/pdfkit/pdfkit/wiki/Rails)
-- Use with Heroku
+- [Use with Heroku](https://github.com/pdfkit/pdfkit/wiki/Use-with-Heroku)
 - [Use with Engine Yard](https://github.com/pdfkit/pdfkit/wiki/Engine-Yard)
 - [On-demand PDFs in Rack apps (Middleware)](https://github.com/pdfkit/pdfkit/wiki/Middleware)
 - [Troubleshooting](https://github.com/pdfkit/pdfkit/wiki/Troubleshooting)
