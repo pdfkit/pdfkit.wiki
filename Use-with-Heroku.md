@@ -24,6 +24,8 @@ And finally instruct PDFKit the location of wkhtmltopdf on Heroku at `config/ini
 
 ``` ruby
 PDFKit.configure do |config|
-  config.wkhtmltopdf = '/app/.apt/usr/local/bin/wkhtmltopdf'
+  if File.executable? '/app/.apt/usr/local/bin/wkhtmltopdf'
+    config.wkhtmltopdf = '/app/.apt/usr/local/bin/wkhtmltopdf'
+  end
 end
 ```
