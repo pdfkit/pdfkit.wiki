@@ -17,4 +17,8 @@ Once in the directory on your local machine, you'll want to do some setup.
 
 ## Running the tests
 
+Ensure you have everything set up correctly by running the tests.
+
+`bundle exec rspec spec/`
+
 ## Command line smoke testing
