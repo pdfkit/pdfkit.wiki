@@ -1,5 +1,7 @@
 Visit the [wkhtmltopdf home page](http://wkhtmltopdf.org/) and download the binary from the [downloads page](http://wkhtmltopdf.org/downloads.html#stable).
 
+**PDFKit currently only supports wkhtmltopdf versions 0.9.9 and below**
+
 ## Linux
 
 Install the package using your distribution's package manager. In case your distribution is not listed there, please compile the source code. It is not recommended to install the binary compiled for another distribution/version, as it may have been compiled with different settings/libraries.
