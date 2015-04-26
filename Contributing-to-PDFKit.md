@@ -11,6 +11,7 @@ Once in the directory on your local machine, you'll want to do some setup.
 
 * Like any good gem, PDFKit has a ton of dependencies on other gems. Let's retrieve them by running:
   * `bundle install`
+* PDFKit relies on a command-line utility, wkHTMLtoPDF, to handle the actual work of converting HTML strings to PDFs. Follow [these OS specific instructions](https://github.com/pdfkit/pdfkit/wiki/Installing-WKHTMLTOPDF) to install this dependency.
 
 # Begin exploring
 
