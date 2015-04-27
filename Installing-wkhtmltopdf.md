@@ -12,7 +12,7 @@ Download [the appropriate installer](http://downloads.sourceforge.net/project/wk
 
 ## Mac
 
-Follow the directions below to compile from source
+Run the package.
 
 ## Compilation
 
