@@ -1,4 +1,4 @@
-Visit the [wkhtmltopdf home page](http://wkhtmltopdf.org/) and download the binary from the [downloads page](http://wkhtmltopdf.org/downloads.html#stable).
+Visit the [wkhtmltopdf home page](http://wkhtmltopdf.org/) and download the binary from the [old downloads page](http://wkhtmltopdf.org/old-downloads.html).
 
 **PDFKit currently only supports wkhtmltopdf versions 0.9.9 and below**
 
