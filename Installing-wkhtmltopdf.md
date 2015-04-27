@@ -8,11 +8,11 @@ Install the package using your distribution's package manager. In case your dist
 
 ## Windows
 
-Run the installer and [tell PDFKit where it is](https://github.com/pdfkit/pdfkit#configuration).
+Download [the appropriate installer](http://downloads.sourceforge.net/project/wkhtmltopdf/old-archive/windows/wkhtmltopdf-0.9.9-installer.exe) Run the installer and [tell PDFKit where it is](https://github.com/pdfkit/pdfkit#configuration).
 
 ## Mac
 
-Run the package.
+Follow the directions below to compile from source
 
 ## Compilation
 
