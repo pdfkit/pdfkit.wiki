@@ -17,3 +17,11 @@ This can happen when You use wkhtmltopdf in oder version then You should (for ex
 
 PDFKit does some rather expensive operations to keep the API simple, like parsing your html to extract stylesheets.  
 If you need to speed it up see this gist https://gist.github.com/1330326  
+
+### Changing the orientation of the page
+
+Include the following tag on the page that you are trying to render:
+
+```
+<meta name="pdfkit-orientation" content="Landscape"/>
+```
