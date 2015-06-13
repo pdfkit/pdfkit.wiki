@@ -1,4 +1,12 @@
-you will probably experience an "Errno::EPIPE (Broken pipe)" error in your rails logs.
+If you see "Errno::EPIPE (Broken pipe)" error in your logs, there is a problem with wkhtmltopdf and how it was installed.
+
+### Bad Linux install (from https://github.com/pdfkit/pdfkit/issues/232)
+
+This happens when you install wkhtmltopdf via the wkhtmltopdf-binary gem
+
+It's resolved in my case after using the apt-get version on ubuntu 14.10.
+
+### SELinux issues
 
 What to do : login as root or with  `su -`
 
