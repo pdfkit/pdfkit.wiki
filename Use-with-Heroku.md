@@ -17,7 +17,7 @@ https://github.com/a2ikm/heroku-buildpack-libjpeg62.git
 Use apt-get to install wkhtmltopdf. Create an `Aptfile` in your repository root with content:
 
 ```
-http://downloads.sourceforge.net/project/wkhtmltopdf/0.12.2.1/wkhtmltox-0.12.2.1_linux-trusty-amd64.deb
+http://download.gna.org/wkhtmltopdf/0.12/0.12.2.1/wkhtmltox-0.12.2.1_linux-trusty-amd64.deb
 ```
 
 And finally instruct PDFKit the location of wkhtmltopdf on Heroku at `config/initializers/pdfkit.rb`:
