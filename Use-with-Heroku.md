@@ -3,7 +3,7 @@
 First you need to use the [heroku-buildpack-multi](https://github.com/heroku/heroku-buildpack-multi.git):
 
 ```
-heroku buildpack:set https://github.com/heroku/heroku-buildpack-multi.git
+heroku buildpacks:set https://github.com/heroku/heroku-buildpack-multi.git
 ```
 
 Then create a `.buildpacks` file in your repo root containing:
