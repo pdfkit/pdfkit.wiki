@@ -9,9 +9,9 @@ heroku buildpacks:set https://github.com/heroku/heroku-buildpack-multi.git
 Then create a `.buildpacks` file in your repo root containing:
 
 ```
-https://github.com/ddollar/heroku-buildpack-apt.git
-https://github.com/heroku/heroku-buildpack-ruby.git
-https://github.com/a2ikm/heroku-buildpack-libjpeg62.git
+https://github.com/ddollar/heroku-buildpack-apt
+https://github.com/heroku/heroku-buildpack-ruby
+https://github.com/a2ikm/heroku-buildpack-libjpeg62
 ```
 
 Use apt-get to install wkhtmltopdf. Create an `Aptfile` in your repository root with content:
