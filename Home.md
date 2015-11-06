@@ -46,7 +46,7 @@ kit = PDFKit.new(url, cookie: {cookie_name, cookie_value})
 
 Continue setting up:
 --------------------
-- [Configuration options](https://github.com/pdfkit/pdfkit/wiki/Configuration)
+- [Configuration options](https://github.com/pdfkit/pdfkit/wiki/Configuration:-Global,-and-Per-Page)
 - [Use with Rails](https://github.com/pdfkit/pdfkit/wiki/Rails)
 - [Use with Heroku](https://github.com/pdfkit/pdfkit/wiki/Use-with-Heroku)
 - [Use with Engine Yard](https://github.com/pdfkit/pdfkit/wiki/Engine-Yard)
