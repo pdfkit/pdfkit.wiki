@@ -1,5 +1,5 @@
 Here is how I configured a dynamic header and footer
-
+```
   def config
     PDFKit.configure do |config|
       config.wkhtmltopdf = "/usr/local/bin/wkhtmltopdf"
@@ -31,3 +31,4 @@ Here is how I configured a dynamic header and footer
     #file.rewind # required in old versions of wkhtmltopdf but not 0.12.5
     file.path
   end
+```
