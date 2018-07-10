@@ -28,7 +28,9 @@ Here is how I configured a dynamic header and footer
     compiled = ERB.new(File.read("#{Rails.root}/app/views/reports/#{type}.html.erb")).result(binding)
     file = Tempfile.new(["#{type}",".html"])
     file.write(compiled)
-    #file.rewind # required in old versions of wkhtmltopdf but not 0.12.5
+    file.rewind
     file.path
   end
 ```
+
+Make sure you don't have any broken links in your html files otherwise wkhtmltopdf will break tests.
