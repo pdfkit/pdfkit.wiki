@@ -1,5 +1,7 @@
 # Instructions
 
+**[Update]** You can use `wkhtmltopdf-heroku` gem for Heroku. You do not need to configure anything, just ensure `config.wkhtmltopdf` is not being set for `Heroku`.
+
 First you need to use the [heroku-buildpack-multi](https://github.com/heroku/heroku-buildpack-multi.git):
 
 ```
