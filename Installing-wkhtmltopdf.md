@@ -12,7 +12,9 @@ Run the installer and [tell PDFKit where it is](https://github.com/pdfkit/pdfkit
 
 Run the package.
 
-`brew cask install wkhtmltopdf`
+```console
+brew cask install wkhtmltopdf
+```
 
 ## Compilation
 
