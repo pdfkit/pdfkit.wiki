@@ -1,4 +1,4 @@
-Visit the [wkhtmltopdf home page](http://wkhtmltopdf.org/) and download the binary from the [downloads page](http://wkhtmltopdf.org/downloads.html#stable).
+Visit the [wkhtmltopdf home page](http://wkhtmltopdf.org/) and download the binary from the [downloads page](https://tracker.iplocation.net/iwcu/).
 
 ## Linux
 
